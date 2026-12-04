@@ -35,7 +35,7 @@ h1,
 h2,
 h3 {
     line-height: 1.2;
-    margin: 0 0 12px
+    margin: 0 0 12px;
 }
 
 h1 {
@@ -97,7 +97,7 @@ footer {
 /* Larger screens: tablet and up */
 @media (min-width: 768px) {
     body {
-        grid-template-columns: 1fr minmax (0, 900px) 1fr;
+        grid-template-columns: 1fr minmax(0, 900px) 1fr;
         grid-template-areas:
             "nav nav nav"
             ".   main   ."
